@@ -1,0 +1,123 @@
+{
+  "info": {
+    "name": "02-APIRest",
+    "description": "",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Transaction",
+      "event": [],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{url}}/transactions",
+          "protocol": "",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "transactions"
+          ],
+          "query": [],
+          "variable": []
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Transation 01\",\n  \"amount\": 1000,\n  \"type\": \"credit\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Get Transaction",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{url}}/transactions/61434593-17e7-4316-9f0a-928edcae4ec5",
+          "protocol": "",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "transactions",
+            "61434593-17e7-4316-9f0a-928edcae4ec5"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "List Transactions",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{url}}/transactions",
+          "protocol": "",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "transactions"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "Summary Transactions",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{url}}/transactions/summary",
+          "protocol": "",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "transactions",
+            "summary"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "url",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}

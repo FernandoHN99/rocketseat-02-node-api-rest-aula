@@ -1,0 +1,160 @@
+{
+  "name": "02-APIRest",
+  "version": "1",
+  "items": [
+    {
+      "type": "http",
+      "name": "Create Transaction",
+      "filename": "Create Transaction.bru",
+      "seq": 1,
+      "settings": {},
+      "tags": [],
+      "request": {
+        "url": "{{url}}/transactions",
+        "method": "POST",
+        "headers": [],
+        "params": [],
+        "body": {
+          "mode": "json",
+          "json": "{\n  \"title\": \"Transation 01\",\n  \"amount\": 1000,\n  \"type\": \"credit\"\n}",
+          "formUrlEncoded": [],
+          "multipartForm": [],
+          "file": []
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": "",
+        "auth": {
+          "mode": "none"
+        }
+      }
+    },
+    {
+      "type": "http",
+      "name": "Get Transaction",
+      "filename": "Get Transaction.bru",
+      "seq": 3,
+      "settings": {},
+      "tags": [],
+      "request": {
+        "url": "{{url}}/transactions/61434593-17e7-4316-9f0a-928edcae4ec5",
+        "method": "GET",
+        "headers": [],
+        "params": [],
+        "body": {
+          "mode": "none",
+          "json": "{\n  \"title\": \"Transation 01\",\n  \"amount\": 1000,\n  \"type\": \"credit\"\n}",
+          "formUrlEncoded": [],
+          "multipartForm": [],
+          "file": []
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": "",
+        "auth": {
+          "mode": "none"
+        }
+      }
+    },
+    {
+      "type": "http",
+      "name": "List Transactions",
+      "filename": "List Transactions.bru",
+      "seq": 2,
+      "settings": {},
+      "tags": [],
+      "request": {
+        "url": "{{url}}/transactions",
+        "method": "GET",
+        "headers": [],
+        "params": [],
+        "body": {
+          "mode": "none",
+          "json": "{\n  \"title\": \"Transation 01\",\n  \"amount\": 1000,\n  \"type\": \"credit\"\n}",
+          "formUrlEncoded": [],
+          "multipartForm": [],
+          "file": []
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": "",
+        "auth": {
+          "mode": "none"
+        }
+      }
+    },
+    {
+      "type": "http",
+      "name": "Summary Transactions",
+      "filename": "Summary Transactions.bru",
+      "seq": 4,
+      "settings": {},
+      "tags": [],
+      "request": {
+        "url": "{{url}}/transactions/summary",
+        "method": "GET",
+        "headers": [],
+        "params": [],
+        "body": {
+          "mode": "none",
+          "json": "{\n  \"title\": \"Transation 01\",\n  \"amount\": 1000,\n  \"type\": \"credit\"\n}",
+          "formUrlEncoded": [],
+          "multipartForm": [],
+          "file": []
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "docs": "",
+        "auth": {
+          "mode": "none"
+        }
+      }
+    }
+  ],
+  "activeEnvironmentUid": "L0vSLFUHgLFZOKr73nwzU",
+  "environments": [
+    {
+      "variables": [
+        {
+          "name": "url",
+          "value": "https://zero2-apirestnodejs-backend.onrender.com",
+          "enabled": true,
+          "secret": false,
+          "type": "text"
+        }
+      ],
+      "name": "02-ApiRestNodejs"
+    },
+    {
+      "variables": [
+        {
+          "name": "url",
+          "value": "http://localhost:3333",
+          "enabled": true,
+          "secret": false,
+          "type": "text"
+        }
+      ],
+      "name": "Localhost"
+    }
+  ],
+  "brunoConfig": {
+    "version": "1",
+    "name": "02-APIRest",
+    "type": "collection",
+    "ignore": [
+      "node_modules",
+      ".git"
+    ],
+    "size": 0.0009603500366210938,
+    "filesCount": 6
+  }
+}
