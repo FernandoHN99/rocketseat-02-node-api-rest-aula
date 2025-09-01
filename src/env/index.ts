@@ -1,5 +1,5 @@
 // Antes era: import 'dotenv/config'
-// Utilizamos o config do dotenv para passar o path do arquivo .env que queremos utilizar, quando estamos em ambiente de testes ().env.test)
+// Utilizamos o config do dotenv para passar o path do arquivo .env que queremos utilizar, quando estamos em ambiente de testes (.env.test)
 import { config } from 'dotenv'
 import { z } from 'zod'
 
